@@ -8,7 +8,7 @@ clikt = "com.github.ajalt.clikt:clikt:5.2.1"
 kotlin-logging = "io.github.oshai:kotlin-logging-jvm:7.0.14"
 testcontainers-localstack = "org.testcontainers:testcontainers-localstack:2.0.4"
 kotest-assertions-core= "io.kotest:kotest-assertions-core:6.1.11"
-awaitility-kotlin = "org.awaitility:awaitility-kotlin:4.3.0"
+awaitility-kotlin = "org.awaitility:awaitility-kotlin:4.4.0"
 mockk = "io.mockk:mockk:1.14.13"
 slf4j-api = "org.slf4j:slf4j-api:2.0.17"
 kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines" }
